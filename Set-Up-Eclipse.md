@@ -1,4 +1,4 @@
-# These are the steps to setting up Eclipse to work with GitHub.
+**These are the steps to setting up Eclipse to work with GitHub.**
 
 1. Make a new workspace
 
