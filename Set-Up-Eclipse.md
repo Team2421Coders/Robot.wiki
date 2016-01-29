@@ -1,5 +1,6 @@
 **These are the steps to setting up Eclipse to work with GitHub.**
 
+1. Install the newest Eclipse Java Mars  
 1. Make a new workspace  
 1. Open the Git perspective (Window>Perspective>Open Perspective>Other...>Git)  
 1. Choose "Clone a Git Repository"  
