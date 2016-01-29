@@ -1,9 +1,9 @@
 **Pushing existing projects to the repository**
 
-Change to the Git perspective  
-Right click the Robot repository  
-Click "Push Branch Master"  
-Enter your login information  
-Make changes to merge if necessary  
-Add commit message if necessary  
-Click finish  
+1. Change to the Git perspective  
+1. Right click the Robot repository  
+1. Click "Push Branch Master"  
+1. Enter your login information  
+1. Make changes to merge if necessary  
+1. Add commit message if necessary  
+1. Click finish  
