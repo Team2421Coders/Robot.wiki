@@ -1,4 +1,5 @@
-This is important so that everyone can use the same project without conflicts with build libraries.   
+This is important so that everyone can use the same project without conflicts with build libraries.
+
 1. Open Window>Preferences  
 1. Navigate to Java>Build Path>Classpath Variables  
 1. Click new  
