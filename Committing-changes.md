@@ -8,7 +8,7 @@
 1. Enter your login information(idk maybe)  
 1. Click finish  
 
-If it wont let you commit try to use the merge tool
+If it won't let you commit try to use the merge tool
 
 1. Right click project > Merge Tool...  
 1. Edit the file to your liking  
