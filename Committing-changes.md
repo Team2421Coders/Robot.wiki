@@ -14,5 +14,6 @@ If it wont let you commit try to use the merge tool
 1. Edit the file to your liking  
 1. Right click edited file > Add To Index  
 1. Do this for all conflicts  
+
 This should merge properly and allow you to commit
 
